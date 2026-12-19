@@ -75,4 +75,4 @@ This lab runs in an isolated virtual network for educational purposes only. Do n
 
 ## Author
 **Mehul Chavda** – MCA Cybersecurity student | Aspiring SOC Analyst
-[LinkedIn](www.linkedin.com/in/mehul-chavda-130071297) · [GitHub](https://github.com/Mehul1275)
+[LinkedIn](https://www.linkedin.com/in/mehul-chavda-130071297/) · [GitHub](https://github.com/Mehul1275)
