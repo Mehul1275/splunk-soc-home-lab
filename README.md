@@ -9,7 +9,7 @@ A home SOC environment where I simulate attacks from a Kali machine and detect t
 - Document investigations like a real incident report
 
 ## Architecture
-
+Full diagram and VM specs: [architecture/lab-architecture.md](architecture/lab-architecture.md)
 
 | VM | OS | Role | IP |
 |---|---|---|---|
