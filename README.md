@@ -40,9 +40,9 @@ Windows Victim (Sysmon + Event Logs)
 ## Attack Simulations and Detections
 | # | Attack | MITRE ID | Detection | Status |
 |---|---|---|---|---|
-| 1 | Nmap port scan | T1046 | Planned |
-| 2 | RDP/SMB brute force | T1110 | Planned |
-| 3 | Suspicious PowerShell | T1059.001 | Planned |
+| 1 | RDP brute force | T1110 | [link](detections/01-rdp-bruteforce.spl.md) | Done |
+| 2 | Malicious local account creation | T1136.001 | [link](detections/02-malicious-account-creation.spl.md) | Done |
+| 3 | Nmap port scan | T1046 | - | Planned |
 
 ## Screenshots
 | | |
