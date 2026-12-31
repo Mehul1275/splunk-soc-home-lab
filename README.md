@@ -43,6 +43,7 @@ Windows Victim (Sysmon + Event Logs)
 | 1 | RDP brute force | T1110 | [link](detections/01-rdp-bruteforce.spl.md) | Done |
 | 2 | Malicious local account creation | T1136.001 | [link](detections/02-malicious-account-creation.spl.md) | Done |
 | 3 | Nmap port scan | T1046 | [link](detections/03-nmap-portscan.spl.md) | Done |
+| 4 | Account lockout (brute force vs. policy) | T1110 | [link](detections/04-account-lockout.spl.md) | Done |
 
 ## Screenshots
 | | |
