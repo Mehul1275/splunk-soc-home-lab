@@ -45,6 +45,7 @@ Windows Victim (Sysmon + Event Logs)
 | 3 | Nmap port scan | T1046 | [link](detections/03-nmap-portscan.spl.md) | Done |
 | 4 | Account lockout (brute force vs. policy) | T1110 | [link](detections/04-account-lockout.spl.md) | Done |
 | 5 | Scheduled task persistence | T1053.005 | [link](detections/05-scheduled-task-persistence.spl.md) | Done |
+| 6 | Credential dumping (Mimikatz) | T1003.001 | [link](detections/06-credential-dumping-mimikatz.spl.md) | Done |
 
 ## Screenshots
 | | |
