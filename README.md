@@ -46,6 +46,7 @@ Windows Victim (Sysmon + Event Logs)
 | 4 | Account lockout (brute force vs. policy) | T1110 | [link](detections/04-account-lockout.spl.md) | Done |
 | 5 | Scheduled task persistence | T1053.005 | [link](detections/05-scheduled-task-persistence.spl.md) | Done |
 | 6 | Credential dumping (Mimikatz) | T1003.001 | [link](detections/06-credential-dumping-mimikatz.spl.md) | Done |
+| 7 | System & network discovery | T1082/T1016/T1033/T1087 | [link](detections/07-system-network-discovery.spl.md) | Done |
 
 ## Screenshots
 | | |
